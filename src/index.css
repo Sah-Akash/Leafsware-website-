@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,150..800;1,150..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-forest: #1e3f20;
+  --color-forest-light: #2d5a30;
+  --color-forest-dark: #132515;
+  --color-kraft: #9b7b56;
+  --color-kraft-light: #faf5ee;
+  --color-kraft-dark: #836545;
+  --color-sand: #faf5ee;
+  --color-sand-medium: #e8dbc9;
+  --color-earth: #1e3f20;
+  --color-sage: #1e3f20;
+  --color-sage-light: #eaf2eb;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-earth);
+    font-family: var(--font-sans);
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Leafsware - Pure Sustainable Dining",
+  "description": "Leafsware provides stunning, 100% natural and compostable Sal and Areca leaf plates. Crafted with zero chemicals for elegant, eco-friendly events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
