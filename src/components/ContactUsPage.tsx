@@ -43,18 +43,18 @@ export default function ContactUsPage() {
 
   const warehouses = [
     {
-      city: "Midnapore Dry Kilns",
+      city: "Rampurhat",
       role: "Raw Harvest & Pressing",
-      address: "Industrial Forestry Hub, Midnapore East, West Bengal, India",
+      address: "Rampurhat, Mahajanpatty, West Bengal, India",
       hours: "08:00 - 18:00 IST (Mon - Sat)",
-      phone: "+91 (03222) 255401"
+      phone: "+91 (7908) 083876"
     },
     {
-      city: "Kharagpur Port Desk",
+      city: "Rampurhat",
       role: "Global Marine Logistics",
-      address: "Logistics Block Sector 4, Kharagpur IT Park, West Bengal, India",
+      address: "Rampurhat, Mahajanpatty, West Bengal, India",
       hours: "09:00 - 17:00 IST (Mon - Fri)",
-      phone: "+91 (03222) 299102"
+      phone: "+91 (7908) 083876"
     }
   ];
 
