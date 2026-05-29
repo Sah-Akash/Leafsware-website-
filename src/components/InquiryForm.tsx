@@ -110,7 +110,7 @@ export default function InquiryForm() {
               <div className="space-y-3 pt-2 text-xs">
                 <div className="flex items-center gap-3 text-earth">
                   <MapPin className="w-4 h-4 text-forest shrink-0" />
-                  <span>Kharagpur, Midnapore, West Bengal, India</span>
+                  <span>Rampurhat, Birbhum, West Bengal, India</span>
                 </div>
                 <div className="flex items-center gap-3 text-earth">
                   <Mail className="w-4 h-4 text-forest shrink-0" />
@@ -118,7 +118,7 @@ export default function InquiryForm() {
                 </div>
                 <div className="flex items-center gap-3 text-earth">
                   <Phone className="w-4 h-4 text-forest shrink-0" />
-                  <span>+91 XXXXX XXXXX (Trade Inquiry Line)</span>
+                  <span>+91 79080 83876 (Trade Inquiry Line)</span>
                 </div>
               </div>
             </div>
